@@ -1,0 +1,22 @@
+# robots.txt — 노르웨이숲 저상형 원목 깔판 GEO 시안
+# AI 검색·인용 봇과 일반 크롤러 모두 허용
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+# LLM용 요약 문서는 사이트 루트의 /llms.txt 에 있습니다.
