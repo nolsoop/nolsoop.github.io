@@ -415,3 +415,14 @@ footer.site-footer .foot-links a{font-size:13px}
   .lineup-strip .wrap{gap:6px}
   .brand-facts{grid-template-columns:1fr}
 }
+
+/* ---------- header with full lineup navigation ---------- */
+.site-header .wrap.header-top{display:flex;align-items:center;gap:16px;min-height:56px}
+.site-header .wrap.header-nav{display:block;width:100%;padding-bottom:9px}
+.nav{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;width:100%;margin:0}
+.nav a{font-size:12.6px;padding:4px 0;border-bottom:1px solid transparent}
+.nav a[aria-current="page"]{color:var(--wood-dark);border-bottom-color:var(--wood)}
+.nav a.btn.small{font-size:12.5px;padding:7px 14px;margin-left:auto;border-bottom:none}
+@media (max-width:760px){
+  .site-header .wrap.header-nav{display:none}
+}

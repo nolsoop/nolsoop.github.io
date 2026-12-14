@@ -1,1 +1,13 @@
 preview_*.png
+
+# build scripts & working notes (not part of the published site)
+__pycache__/
+build.py
+build_data.py
+build_data2.py
+make_llms.py
+NOTES_facts_2026-12-14.md
+
+# unused working images
+assets/1043901*.jpg
+assets/sofa_main2.jpg
