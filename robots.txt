@@ -1,4 +1,4 @@
-# robots.txt — 노르웨이숲 저상형 원목 깔판 GEO 시안
+# robots.txt — 노르웨이숲 저상형 원목 깔판 상품 가이드
 # AI 검색·인용 봇과 일반 크롤러 모두 허용
 
 User-agent: OAI-SearchBot
