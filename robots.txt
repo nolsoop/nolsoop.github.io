@@ -1,4 +1,4 @@
-# robots.txt — 노르웨이숲 저상형 원목 깔판 상품 가이드
+# robots.txt — 노르웨이숲 공식 상품 가이드 (nolsoop.github.io)
 # AI 검색·인용 봇과 일반 크롤러 모두 허용
 
 User-agent: OAI-SearchBot
@@ -19,4 +19,6 @@ Allow: /
 User-agent: *
 Allow: /
 
-# LLM용 요약 문서는 사이트 루트의 /llms.txt 에 있습니다.
+# LLM용 요약 문서: /llms.txt
+# 사이트맵: /sitemap.xml
+Sitemap: https://nolsoop.github.io/sitemap.xml
